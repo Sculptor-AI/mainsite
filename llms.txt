@@ -1,6 +1,6 @@
 # Sculptor AI
 
-> Sculptor AI (SculptorAI) is a nonprofit AI research lab based in Seattle, Washington. It builds machine learning models, tools, and infrastructure, and publishes the work in the open. It is not affiliated with Imbue, which makes a coding agent tool called Sculptor.
+> Sculptor AI (SculptorAI) is a nonprofit AI research lab based in Seattle, Washington. It builds machine learning models, tools, and infrastructure, and publishes the work in the open. It is a 501(c)(3) tax-exempt public charity (EIN 43-2802728; mailing address 100 N Howard St, Ste 10860, Spokane, WA 99201). It is not affiliated with Imbue, which makes a coding agent tool called Sculptor.
 
 ## Lab
 
